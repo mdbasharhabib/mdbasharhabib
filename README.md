@@ -1,10 +1,10 @@
-# 👋 Hi, I'm MD BASHAR
+# 👋 Hi, I'm md bashar
 
 🚀 I build useful apps and websites people love to use.
 
 ## ✨ Featured Project: NexLink
 
-**[NexLink](https://sahed1114.github.io/NexLink/)** — Download • Speed Test • Free Call, all in one link.
+**[NexLink](https://mdbasharhabib.github.io/NexLink/)** — Download • Speed Test • Free Call, all in one link.
 
 - 📥 Social media downloader — choose your quality
 - ⚡ Internet speed test
@@ -13,7 +13,7 @@
 - 📱 Installable PWA
 - 🔐 Email-code login
 
-👉 Try it live: https://sahed1114.github.io/NexLink/
+👉 Try it live: https://mdbasharhabib.github.io/NexLink/
 
 ## 🔭 What's Next
 
