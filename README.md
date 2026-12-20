@@ -2,9 +2,9 @@
 
 🚀 I build useful apps and websites people love to use.
 
-## ✨ Featured Project: Velink
+## ✨ Featured Project: Velink BD
 
-**[Velink](https://velinkbd.vercel.app/)** — Download • Speed Test • Free Call, all in one link.
+**[Velink BD](https://velinkbd.vercel.app/)** — Download • Speed Test • Free Call, all in one link.
 
 - 📥 Social media downloader — choose your quality
 - ⚡ Internet speed test
