@@ -2,9 +2,9 @@
 
 🚀 I build useful apps and websites people love to use.
 
-## ✨ Featured Project: NexLink
+## ✨ Featured Project: Velink
 
-**[NexLink](https://mdbasharhabib.github.io/NexLink/)** — Download • Speed Test • Free Call, all in one link.
+**[Velink](https://velinkbd.vercel.app/)** — Download • Speed Test • Free Call, all in one link.
 
 - 📥 Social media downloader — choose your quality
 - ⚡ Internet speed test
@@ -13,7 +13,9 @@
 - 📱 Installable PWA
 - 🔐 Email-code login
 
-👉 Try it live: https://mdbasharhabib.github.io/NexLink/
+👉 Try it live: https://velinkbd.vercel.app/
+
+💻 GitHub repo: https://github.com/mdbasharhabib/Velink
 
 ## 🔭 What's Next
 
