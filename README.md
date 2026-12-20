@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, I'm MD BASHAR
 
-<!--
-**Sahed1114/Sahed1114** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 I build useful apps and websites people love to use.
 
-Here are some ideas to get you started:
+## ✨ Featured Project: NexLink
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[NexLink](https://sahed1114.github.io/NexLink/)** — Download • Speed Test • Free Call, all in one link.
+
+- 📥 Social media downloader — choose your quality
+- ⚡ Internet speed test
+- 📞 Free audio & video calls with a unique link
+- 🌐 Bangla / English support
+- 📱 Installable PWA
+- 🔐 Email-code login
+
+👉 Try it live: https://sahed1114.github.io/NexLink/
+
+## 🔭 What's Next
+
+More apps and websites are coming soon — stay tuned!
+
+## 📫 Connect With Me
+
+- 𝕏 [X — @mdbasharhabib](https://x.com/mdbasharhabib)
